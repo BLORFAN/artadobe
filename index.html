@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Tutoriel interactif – Rangoli avec Adobe Illustrator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background: #f7b733;
+            color: #222;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 20px auto 40px auto;
+            background: #fff;
+            padding: 20px 25px 40px 25px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 10px;
+        }
+
+        h2 {
+            margin-top: 30px;
+            border-left: 6px solid #f7b733;
+            padding-left: 10px;
+        }
+
+        .intro {
+            background: #fff8e5;
+            border-left: 4px solid #f7b733;
+            padding: 10px 15px;
+            border-radius: 6px;
+        }
+
+        details {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin: 15px 0;
+            padding: 10px 12px;
+            background: #fafafa;
+        }
+
+        details summary {
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 1.05em;
+        }
+
+        .step-content {
+            margin-top: 10px;
+        }
+
+        .step-image {
+            text-align: center;
+            margin: 15px 0;
+        }
+
+        .step-image img {
+            max-width: 95%;
+            height: auto;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .check-block {
+            margin-top: 10px;
+            background: #eef8ff;
+            padding: 8px 10px;
+            border-radius: 6px;
+            border: 1px dashed #79a6d2;
+            font-size: 0.95em;
+        }
+
+        .notes {
+            margin-top: 10px;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 70px;
+            resize: vertical;
+            padding: 6px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-family: inherit;
+            font-size: 0.95em;
+        }
+
+        .quiz {
+            margin-top: 25px;
+            padding: 15px;
+            border-radius: 8px;
+            background: #e9f8ec;
+            border: 1px solid #7bcf91;
+        }
+
+        .quiz h3 {
+            margin-top: 0;
+        }
+
+        .question {
+            margin-bottom: 12px;
+        }
+
+        .question p {
+            margin: 0 0 5px 0;
+        }
+
+        .result {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .btn {
+            padding: 8px 15px;
+            border-radius: 6px;
+            border: none;
+            background: #f7b733;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #e4a42c;
+        }
+
+        .footer-note {
+            margin-top: 25px;
+            font-size: 0.9em;
+            color: #555;
+            background: #fff8e5;
+            padding: 10px 12px;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Tutoriel interactif : Réaliser un Rangoli dans Adobe Illustrator</h1>
+    <p>Exercice pas à pas avec images + petites activités pour les élèves</p>
+</header>
+
+<main>
+    <section class="intro">
+        <p>
+            Dans ce tutoriel, tu vas apprendre à créer un <strong>dessin de rangoli</strong> 
+            (motif décoratif circulaire) avec <strong>Adobe Illustrator</strong>.
+            Suis les étapes, regarde les images, coche les cases quand tu as compris 
+            et réponds au petit quiz à la fin.
+        </p>
+        <p>
+            Niveaux visés : 2de / 1re / Terminale STI2D – Activité graphique numérique.
+        </p>
+    </section>
+
+    <!-- ÉTAPE 1 -->
+    <h2>Étape 1 – Créer un document + afficher la grille</h2>
+    <details open>
+        <summary>Voir l'explication et l'image</summary>
+        <div class="step-content">
+            <ol>
+                <li>Ouvre <strong>Adobe Illustrator</strong>.</li>
+                <li>Va dans <em>File &rarr; New</em> (Fichier &rarr; Nouveau).</li>
+                <li>Choisis un format carré, par exemple <strong>1080 × 1080 px</strong>.</li>
+                <li>Clique sur <strong>Create</strong> (Créer).</li>
+                <li>Active la grille : <em>View &rarr; Show Grid</em> (Afficher la grille).</li>
+                <li>Optionnel : <em>View &rarr; Snap to Grid</em> (Magnétisme à la grille).</li>
+            </ol>
+
+            <div class="step-image">
+                <!-- Image step1 -->
+                <img src="step1.png" alt="Step 1 : Grille + cercle principal">
+                <p><em>Image 1 – Grille et grand cercle de base.</em></p>
+            </div>
+
+            <div class="check-block">
+                <label>
+                    <input type="checkbox">
+                    J'ai réussi à créer un nouveau document avec une grille visible.
+                </label>
+            </div>
+
+            <div class="notes">
+                <label>Mes remarques pour cette étape :</label>
+                <textarea placeholder="Note ici ce qui t'a semblé facile ou difficile..."></textarea>
+            </div>
+        </div>
+    </details>
+
+    <!-- ÉTAPE 2 -->
+    <h2>Étape 2 – Dessiner les cercles de base</h2>
+    <details>
+        <summary>Voir l'explication et l'image</summary>
+        <div class="step-content">
+            <ol>
+                <li>Sélectionne l’outil <strong>Ellipse (L)</strong>.</li>
+                <li>Maintiens la touche <strong>Shift</strong> enfoncée pour dessiner un grand cercle
+                    bien rond au centre de la page (cercle extérieur du rangoli).</li>
+                <li>Avec le même outil, dessine un <strong>deuxième cercle plus petit</strong> à l'intérieur
+                    (zone centrale décorative).</li>
+            </ol>
+
+            <div class="step-image">
+                <img src="step2.png" alt="Step 2 : cercle intérieur">
+                <p><em>Image 2 – Grand cercle + cercle intérieur.</em></p>
+            </div>
+
+            <div class="check-block">
+                <label>
+                    <input type="checkbox">
+                    J'ai créé le grand cercle extérieur et le cercle intérieur.
+                </label>
+            </div>
+        </div>
+    </details>
+
+    <!-- ÉTAPE 3 -->
+    <h2>Étape 3 – Créer un premier pétale</h2>
+    <details>
+        <summary>Voir l'explication et l'image</summary>
+        <div class="step-content">
+            <ol>
+                <li>Choisis l’outil <strong>Ellipse</strong> ou <strong>Pen (Plume)</strong>.</li>
+                <li>Crée une forme ovale allongée (pétale) positionnée sur la droite du cercle intérieur.</li>
+                <li>Avec l’outil <strong>Selection directe (A)</strong>, tu peux tirer un sommet pour
+                    rendre la forme plus pointue.</li>
+                <li>Applique une couleur vive à l’intérieur (par ex. jaune, orange, rose).</li>
+            </ol>
+
+            <div class="step-image">
+                <img src="step3.png" alt="Step 3 : un pétale">
+                <p><em>Image 3 – Un premier pétale de rangoli.</em></p>
+            </div>
+
+            <div class="check-block">
+                <label>
+                    <input type="checkbox">
+                    J'ai dessiné un pétale coloré partant de la zone centrale.
+                </label>
+            </div>
+        </div>
+    </details>
+
+    <!-- ÉTAPE 4 -->
+    <h2>Étape 4 – Dupliquer et faire tourner le pétale</h2>
+    <details>
+        <summary>Voir l'explication et l'image</summary>
+        <div class="step-content">
+            <ol>
+                <li>Sélectionne le pétale.</li>
+                <li>Active l’outil <strong>Rotate (R)</strong>.</li>
+                <li><strong>Alt-clic</strong> (Option-clic sur Mac) exactement au centre du cercle.
+                    Une boîte de dialogue s’ouvre.</li>
+                <li>Choisis un angle, par exemple <strong>30°</strong>, puis clique sur <strong>Copy</strong>.</li>
+                <li>Appuie plusieurs fois sur <strong>Ctrl+D</strong> (Cmd+D) pour répéter la rotation
+                    et obtenir une fleur complète de pétales.</li>
+            </ol>
+
+            <div class="step-image">
+                <img src="step4.png" alt="Step 4 : duplication et rotation des pétales">
+                <p><em>Image 4 – Tous les pétales autour du centre.</em></p>
+            </div>
+
+            <div class="check-block">
+                <label>
+                    <input type="checkbox">
+                    J'ai utilisé la rotation + Ctrl+D pour obtenir une fleur complète.
+                </label>
+            </div>
+        </div>
+    </details>
+
+    <!-- ÉTAPE 5 -->
+    <h2>Étape 5 – Décorer l’intérieur du motif</h2>
+    <details>
+        <summary>Voir l'explication et l'image</summary>
+        <div class="step-content">
+            <ol>
+                <li>Dans le cercle central, crée de <strong>petits pétales</strong> ou de petites formes.</li>
+                <li>Ajoute des <strong>cercles</strong>, des <strong>gouttes</strong> ou des <strong>étoiles</strong>.</li>
+                <li>Utilise des couleurs contrastées pour bien différencier centre et pétales.</li>
+            </ol>
+
+            <div class="step-image">
+                <img src="step5.png" alt="Step 5 : décoration intérieure">
+                <p><em>Image 5 – Petites formes décoratives à l’intérieur.</em></p>
+            </div>
+
+            <div class="check-block">
+                <label>
+                    <input type="checkbox">
+                    J'ai ajouté des petites formes décoratives au centre (intérieur du cercle).
+                </label>
+            </div>
+        </div>
+    </details>
+
+    <!-- ÉTAPE 6 -->
+    <h2>Étape 6 – Décorer les bords du grand cercle</h2>
+    <details>
+        <summary>Voir l'explication et l'image</summary>
+        <div class="step-content">
+            <ol>
+                <li>À l’extérieur du grand cercle, dessine des <strong>petits ronds</strong> ou autres formes.</li>
+                <li>Place-les tout autour, en suivant la courbe du cercle (répétition).</li>
+                <li>Tu peux aussi ajouter des petites larmes ou courbes entre les points.</li>
+            </ol>
+
+            <div class="step-image">
+                <img src="step6.png" alt="Step 6 : décoration des bords">
+                <p><em>Image 6 – Dots et petites formes sur le bord extérieur.</em></p>
+            </div>
+
+            <div class="check-block">
+                <label>
+                    <input type="checkbox">
+                    J'ai décoré les bords du rangoli avec des points ou d'autres motifs.
+                </label>
+            </div>
+        </div>
+    </details>
+
+    <!-- ÉTAPE 7 -->
+    <h2>Étape 7 – Ajouter un fond (background)</h2>
+    <details>
+        <summary>Voir l'explication et l'image</summary>
+        <div class="step-content">
+            <ol>
+                <li>Choisis l’outil <strong>Rectangle (M)</strong>.</li>
+                <li>Dessine un rectangle couvrant tout le plan de travail.</li>
+                <li>Donne-lui une couleur douce (beige, violet foncé, bleu nuit, etc.).</li>
+                <li>Envoie le rectangle derrière le rangoli :
+                    <em>Right-click &rarr; Arrange &rarr; Send to Back</em> (Arrière-plan).</li>
+            </ol>
+
+            <div class="step-image">
+                <img src="step7.png" alt="Step 7 : fond derrière le rangoli">
+                <p><em>Image 7 – Le fond coloré est ajouté derrière le motif.</em></p>
+            </div>
+
+            <div class="check-block">
+                <label>
+                    <input type="checkbox">
+                    J'ai ajouté un fond coloré derrière le rangoli.
+                </label>
+            </div>
+        </div>
+    </details>
+
+    <!-- ÉTAPE 8 -->
+    <h2>Étape 8 – Groupement et version finale</h2>
+    <details>
+        <summary>Voir l'explication et les images finales</summary>
+        <div class="step-content">
+            <ol>
+                <li>Sélectionne tous les éléments du rangoli (sans le fond si tu préfères).</li>
+                <li>Regroupe-les : <strong>Ctrl+G</strong> (Cmd+G sur Mac).</li>
+                <li>Tu peux maintenant redimensionner ou déplacer le motif comme un seul objet.</li>
+                <li>Optionnel : ajoute un <strong>Effet &rarr; Stylize &rarr; Drop Shadow</strong>
+                    pour une légère ombre.</li>
+            </ol>
+
+            <div class="step-image">
+                <img src="step8.png" alt="Step 8 : rangoli final groupé">
+                <p><em>Image 8 – Rangoli final (groupé).</em></p>
+            </div>
+
+            <div class="step-image">
+                <img src="step9.png" alt="Step 9 : version finale avec fond">
+                <p><em>Image 9 – Version finale complète avec fond.</em></p>
+            </div>
+
+            <div class="check-block">
+                <label>
+                    <input type="checkbox">
+                    J'ai regroupé tous les éléments et obtenu un rangoli final propre.
+                </label>
+            </div>
+
+            <div class="notes">
+                <label>Idées pour améliorer encore mon rangoli :</label>
+                <textarea placeholder="Couleurs à changer, motifs supplémentaires, variantes possibles..."></textarea>
+            </div>
+        </div>
+    </details>
+
+    <!-- QUIZ INTERACTIF -->
+    <section class="quiz">
+        <h3>Quiz rapide – Vérifie ta compréhension</h3>
+
+        <div class="question">
+            <p>1) Quel outil utilises-tu pour créer un cercle parfait ?</p>
+            <label><input type="radio" name="q1" value="0"> Rectangle Tool (M)</label><br>
+            <label><input type="radio" name="q1" value="1"> Ellipse Tool (L) avec Shift</label><br>
+            <label><input type="radio" name="q1" value="0"> Pen Tool (P)</label>
+        </div>
+
+        <div class="question">
+            <p>2) Quelle commande permet de répéter la rotation d’un pétale automatiquement ?</p>
+            <label><input type="radio" name="q2" value="1"> Ctrl + D (Cmd + D)</label><br>
+            <label><input type="radio" name="q2" value="0"> Ctrl + C</label><br>
+            <label><input type="radio" name="q2" value="0"> Ctrl + R</label>
+        </div>
+
+        <div class="question">
+            <p>3) Pour envoyer le rectangle de fond derrière le rangoli, tu utilises :</p>
+            <label><input type="radio" name="q3" value="1"> Arrange → Send to Back</label><br>
+            <label><input type="radio" name="q3" value="0"> Arrange → Bring to Front</label><br>
+            <label><input type="radio" name="q3" value="0"> Edit → Copy</label>
+        </div>
+
+        <div class="question">
+            <p>4) Pourquoi utilise-t-on la grille au début du travail ?</p>
+            <label><input type="radio" name="q4" value="1"> Pour mieux aligner et centrer les formes</label><br>
+            <label><input type="radio" name="q4" value="0"> Pour colorier plus vite</label><br>
+            <label><input type="radio" name="q4" value="0"> Pour imprimer directement le dessin</label>
+        </div>
+
+        <button class="btn" onclick="corrigerQuiz()">Corriger le quiz</button>
+        <div id="quiz-result" class="result"></div>
+    </section>
+
+    <div class="footer-note">
+        <p>
+            <strong>Pour aller plus loin :</strong> tu peux enregistrer ton travail en
+            <em>.AI</em> (fichier Illustrator) et l’exporter en <em>.PNG</em> ou <em>.JPG</em>
+            pour l’intégrer ensuite dans un document, un site web ou un diaporama de cours.
+        </p>
+    </div>
+</main>
+
+<script>
+    function corrigerQuiz() {
+        const bonnesReponses = {
+            q1: "1",
+            q2: "1",
+            q3: "1",
+            q4: "1"
+        };
+
+        let score = 0;
+        let total = Object.keys(bonnesReponses).length;
+
+        for (let q in bonnesReponses) {
+            const radios = document.getElementsByName(q);
+            let valeur = null;
+            for (let i = 0; i < radios.length; i++) {
+                if (radios[i].checked) {
+                    valeur = radios[i].value;
+                    break;
+                }
+            }
+            if (valeur === bonnesReponses[q]) {
+                score++;
+            }
+        }
+
+        const zoneResultat = document.getElementById("quiz-result");
+        zoneResultat.textContent = "Tu as " + score + " bonne(s) réponse(s) sur " + total + ".";
+        if (score === total) {
+            zoneResultat.textContent += " Bravo, tu maîtrises ce tutoriel !";
+        } else if (score >= 2) {
+            zoneResultat.textContent += " C'est bien, tu peux revoir les étapes où tu hésites.";
+        } else {
+            zoneResultat.textContent += " N'hésite pas à relire calmement le tutoriel et à refaire l'exercice.";
+        }
+    }
+</script>
+
+</body>
+</html>
